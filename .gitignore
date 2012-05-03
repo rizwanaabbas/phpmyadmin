@@ -37,3 +37,5 @@ phpunit.xml
 /test/bootstrap.php
 # Jenkins
 /build/
+config.bat
+node_modules
