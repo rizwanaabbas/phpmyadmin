@@ -1,5 +1,6 @@
 #!/usr/bin/python
 
+import utils.session
 import polib
 import sys
 
